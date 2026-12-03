@@ -1,2 +1,19 @@
-# zeboni-windows-releases
-Zeboni for Windows: the installer and the update file the Windows app reads. Windows only.
+# زبوني لويندوز
+
+هنا ينزل مثبّت زبوني لويندوز، ومعاه ملف التحديث `windows-latest.json` اللي تطبيق ويندوز بيقرأه.
+
+## التحميل
+آخر نسخة من صفحة Releases في المستودع ده. نزّل ملف `zeboni-windows-<version>-setup.exe`.
+
+## تحذير ويندوز وقت التثبيت
+الملف مش موقّع بشهادة، فوندوز هيطلّع شاشة زرقاء اسمها Windows protected your PC. اضغط **More info** وبعدها **Run anyway** وكمّل التثبيت عادي. التحذير ده مش معناه إن الملف فيه مشكلة، معناه بس إننا لسه مبنشتريش شهادة توقيع.
+
+## ملف التحديث
+`windows-latest.json` فيه:
+- `versionCode`: رقم النسخة اللي التطبيق بيقارن بيه مع النسخة اللي عنده.
+- `versionName`: اسم النسخة اللي بتظهر في التطبيق.
+- `installerUrl`: رابط ملف التثبيت.
+- `sha256`: بصمة الملف. التطبيق بيرفض يشغّل أي ملف مش مطابق للبصمة دي.
+- `notes`: سطر قصير عن الجديد في النسخة.
+
+لما ينزل إصدار جديد: ارفع ملف التثبيت في Releases، وبعدها عدّل `windows-latest.json` بالنسخة الجديدة والبصمة والرابط.
